@@ -1,2 +1,2 @@
 python-telegram-bot>=21.0
-pytse-client>=0.14.0
+requests>=2.31.0
